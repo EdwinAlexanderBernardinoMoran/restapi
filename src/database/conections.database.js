@@ -4,7 +4,7 @@ const { Pool } = pg;
 
 const pool = new Pool({
     user: "admin",
-    host: "postgres_container",
+    host: "localhost",
     database: "restapi",
     password: "secret123",
     port: 5432,
